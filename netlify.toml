@@ -1,0 +1,11 @@
+[build]
+  base = "app"
+  command = "npm ci && npm run build"
+  publish = "dist/public"
+
+# React Router / Vite client-side routes: /marketplace, /account, etc.
+# This fallback fixes browser refreshes and direct navigation on frontend routes.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
